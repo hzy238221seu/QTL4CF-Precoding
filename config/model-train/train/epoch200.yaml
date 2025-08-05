@@ -1,0 +1,8 @@
+epoch: 200
+batch_size: 256
+lr: 1e-4
+ratio: 0.7
+sigma: 0
+loss: team
+skip: false
+save_model: false

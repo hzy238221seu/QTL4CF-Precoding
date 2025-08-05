@@ -1,0 +1,9 @@
+__pycache__/
+model-results/
+multirun/
+outputs/
+data/
+.idea/
+.ipynb_checkpoints/
+,sys/
+output.log

@@ -1,0 +1,7 @@
+name: simu
+N_sim: 100
+N_cdf: 100
+L: 2
+N: 2
+K: 4
+save_root: './data/simu'

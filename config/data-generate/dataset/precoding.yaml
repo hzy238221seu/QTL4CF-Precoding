@@ -1,0 +1,10 @@
+name: precoding
+N_sim: 100
+N_cdf: 100
+L: 36
+N: 1
+K: 12
+G: 4
+save_root: './data/precoding'
+region: [60, 50]
+kappa: 1

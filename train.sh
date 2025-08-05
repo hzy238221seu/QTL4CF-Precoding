@@ -1,0 +1,4 @@
+python train.py --multirun dataset.L=2 dataset.N=18 dataset.K=20,18,16,14,12,10 dataset.data_root=./data/precoding save_root=./model-results/precoding train.ratio=0,0.2,0.4,0.6,0.8,1 train.sigma=0.01,0.005,0.0025,0.002,0 train.loss=team,origin
+python train.py --multirun dataset.L=4 dataset.N=9 dataset.K=20,18,16,14,12,10 dataset.data_root=./data/precoding save_root=./model-results/precoding train.ratio=0,0.2,0.4,0.6,0.8,1 train.sigma=0.01,0.005,0.0025,0.002,0 train.loss=team,origin
+python train.py --multirun dataset.L=6 dataset.N=6 dataset.K=20,18,16,14,12,10 dataset.data_root=./data/precoding save_root=./model-results/precoding train.ratio=0,0.2,0.4,0.6,0.8,1 train.sigma=0.01,0.005,0.0025,0.002,0 train.loss=team,origin
+python train.py --multirun dataset.L=9 dataset.N=4 dataset.K=20,18,16,14,12,10 dataset.data_root=./data/precoding save_root=./model-results/precoding train.ratio=0,0.2,0.4,0.6,0.8,1 train.sigma=0.01,0.005,0.0025,0.002,0 train.loss=team,origin

@@ -1,0 +1,1 @@
+python generate_data.py --multirun dataset=precoding dataset.G=2,4,6,9 dataset.K=10,12,14,16,18,20

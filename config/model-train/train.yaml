@@ -1,0 +1,14 @@
+defaults:
+  - train: epoch200
+  - _self_
+
+dataset:
+  N_sim: 100
+  N_cdf: 100
+  L: 2
+  N: 2
+  K: 4
+  data_root: './data/precoding'
+
+
+save_root: './model-results/simu'
