@@ -24,6 +24,6 @@ With **dataset.L** and **dataset.N** pairs, the model training can be started by
 - Everybody can use this project for arbitrary legal usages with cite our work as
 > @ARTICLE{qtl2025hong,
   author={Ziyao Hong and Ting Li and Shu Xu and Chunguo Li and Dongming Wang and Xiaohu You},
-  journal={submitted to IEEE Transactions on Wireless Communications},
+  journal={submitted to IEEE Transactions on Communications},
   title={Cell-Free Distributed Precoding without Iterations on Unreliable Fronthaul by Quadratic Team Learning},
   year={2025}}
